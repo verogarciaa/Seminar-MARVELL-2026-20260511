@@ -1,0 +1,21 @@
+{
+  "comment": "SMBus AC Timing Parameters - Table 2, SMBus Spec 3.3.1 - 400 kHz Class MAXIMUM values",
+  "speed_class": "400kHz",
+  "variant": "maximum",
+  "fSMB_kHz": 400,
+  "tBUF_us":        1.3,
+  "tHD_STA_us":     0.6,
+  "tSU_STA_us":     0.6,
+  "tSU_STO_us":     0.6,
+  "tHD_DAT_ns":     0,
+  "tSU_DAT_ns":     100,
+  "tTIMEOUT_ms_min": 25,
+  "tTIMEOUT_ms_max": 35,
+  "tLOW_us":        1.3,
+  "tHIGH_us_min":   0.6,
+  "tHIGH_us_max":   50.0,
+  "tF_ns_max":      300,
+  "tR_ns_max":      300,
+  "tSPIKE_ns_max":  0,
+  "tPOR_ms":        500
+}

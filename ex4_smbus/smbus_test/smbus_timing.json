@@ -1,0 +1,22 @@
+{
+  "comment": "SMBus AC Timing Parameters from Table 2 of SMBus Spec 3.3.1",
+  "speed_class": "100kHz",
+  "fSMB_kHz": 100,
+  "tBUF_us":   4.7,
+  "tHD_STA_us": 4.0,
+  "tSU_STA_us": 4.7,
+  "tSU_STO_us": 4.0,
+  "tHD_DAT_ns": 0,
+  "tSU_DAT_ns": 250,
+  "tTIMEOUT_ms_min": 25,
+  "tTIMEOUT_ms_max": 35,
+  "tLOW_us":   4.7,
+  "tHIGH_us_min": 4.0,
+  "tHIGH_us_max": 50,
+  "tLOW_TEXT_ms": 25,
+  "tLOW_CEXT_ms": 10,
+  "tF_ns_max": 300,
+  "tR_ns_max": 1000,
+  "tSPIKE_ns_max": 0,
+  "tPOR_ms": 500
+}

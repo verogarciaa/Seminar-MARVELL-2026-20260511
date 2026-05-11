@@ -1,0 +1,13 @@
+# Compiled binaries
+ex1_mux/mux_sim
+ex2_counter/counter_sim
+ex3_fsm/fsm_sim
+
+# VCD waveform files
+*.vcd
+
+# Object files
+*.o
+
+# MDA internal logs
+.mda.log

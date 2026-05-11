@@ -1,0 +1,103 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Thu Apr  9 15:40:11 2026
+[*]
+[dumpfile] "/mrvl2g/dc5prengvs01_s_socp_0066/coemul0/coemul0/wa/rsanchez/upm/pdf-extract-output/Lab_HLS_5_2021/smbus/pdf-extract-output/SMBus_3_3_1_20241020/smbus_test/smbus_trace.vcd"
+[dumpfile_mtime] "Thu Apr  9 15:33:00 2026"
+[dumpfile_size] 19785
+[savefile] "/mrvl2g/dc5prengvs01_s_socp_0066/coemul0/coemul0/wa/rsanchez/upm/pdf-extract-output/Lab_HLS_5_2021/smbus/pdf-extract-output/SMBus_3_3_1_20241020/smbus_test/results_lt_gtkwave.gtkw"
+[timestart] 0
+[size] 1767 1113
+[pos] 496 122
+*-18.000000 1034000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] SystemC.
+[sst_width] 202
+[signals_width] 166
+[sst_expanded] 1
+[sst_vpaned_height] 334
+@28
+[color] 1
+SystemC.arbiter.active
+@22
+[color] 1
+SystemC.arbiter.routed_addr[7:0]
+@29
+[color] 3
+SystemC.bus.SMBCLK
+@28
+[color] 3
+SystemC.bus.SMBDAT
+[color] 3
+SystemC.bus.busy
+[color] 3
+SystemC.bus.clk_driven_ctrl
+[color] 3
+SystemC.bus.clk_driven_slave0
+[color] 3
+SystemC.bus.clk_driven_slave1
+[color] 3
+SystemC.bus.dat_driven_ctrl
+[color] 3
+SystemC.bus.dat_driven_slave0
+[color] 3
+SystemC.bus.dat_driven_slave1
+[color] 2
+SystemC.ctrl.SMBCLK
+[color] 2
+SystemC.ctrl.SMBDAT
+@22
+[color] 2
+SystemC.ctrl.addr[7:0]
+@28
+[color] 2
+SystemC.ctrl.arb_lost
+[color] 2
+SystemC.ctrl.busy
+@22
+[color] 2
+SystemC.ctrl.data[7:0]
+@28
+[color] 5
+SystemC.slave0.SMBCLK
+[color] 5
+SystemC.slave0.SMBDAT
+[color] 5
+SystemC.slave0.ack
+@22
+[color] 5
+SystemC.slave0.addr[7:0]
+@28
+[color] 5
+SystemC.slave0.busy
+@22
+[color] 5
+SystemC.slave0.data[7:0]
+[color] 5
+SystemC.slave0.reg[7:0]
+@28
+[color] 7
+SystemC.slave1.SMBCLK
+[color] 7
+SystemC.slave1.SMBDAT
+[color] 7
+SystemC.slave1.ack
+@22
+[color] 7
+SystemC.slave1.addr[7:0]
+@28
+[color] 7
+SystemC.slave1.busy
+@22
+[color] 7
+SystemC.slave1.data[7:0]
+[color] 7
+SystemC.slave1.reg[7:0]
+@28
+SystemC.tgen.tx_active
+@22
+SystemC.tgen.tx_addr[7:0]
+SystemC.tgen.tx_cmd[7:0]
+SystemC.tgen.tx_count[31:0]
+SystemC.tgen.tx_data[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

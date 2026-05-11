@@ -1,0 +1,21 @@
+{
+  "comment": "SMBus AC Timing Parameters - Table 2, SMBus Spec 3.3.1 - 1 MHz Class MINIMUM values",
+  "speed_class": "1MHz",
+  "variant": "minimum",
+  "fSMB_kHz": 1000,
+  "tBUF_us":        0.5,
+  "tHD_STA_us":     0.26,
+  "tSU_STA_us":     0.26,
+  "tSU_STO_us":     0.26,
+  "tHD_DAT_ns":     0,
+  "tSU_DAT_ns":     50,
+  "tTIMEOUT_ms_min": 25,
+  "tTIMEOUT_ms_max": 35,
+  "tLOW_us":        0.5,
+  "tHIGH_us_min":   0.26,
+  "tHIGH_us_max":   50.0,
+  "tF_ns_max":      120,
+  "tR_ns_max":      120,
+  "tSPIKE_ns_max":  0,
+  "tPOR_ms":        500
+}
